@@ -87,6 +87,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [Tools360Pro PDF to Excel Converter](https://tools360pro.com/tools/pdf-to-excel.html) | Convert PDF tables to a real .xlsx file in the browser, with a preview editor to fix cells, free, no sign-up |
 | [DevToolBox](https://zapbits.xyz/tools/) | 374 free browser developer tools for JSON, encoding, crypto, SQL, regex and more, no sign-up, data stays in the browser | |
 | [DevLune](https://devlune.is-a.si) | 32 free browser developer tools for JSON, encoding, regex, JWT and hashes, no account, nothing uploaded, open source (MIT) |
+| [SpokesX Video Transcript & SRT/VTT Converter](https://www.spokesx.com/tools/video-transcript-srt-vtt-converter) | Convert SRT and WebVTT subtitles bidirectionally, shift cue timestamps in milliseconds, extract indexable HTML5 `<details>` transcripts and plan WCAG 2.2 audio description gaps in the browser - no sign-up, nothing uploaded |
 
 ## Code Playgrounds
 
