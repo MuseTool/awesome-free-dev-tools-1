@@ -2,16 +2,16 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-dev-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-74-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-77-orange.svg)]()
 
-> Free dev tools: 74 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
+> Free dev tools: 77 free developer tools for API testing, everyday utilities, code playgrounds, databases and infrastructure - no credit card required. For developers who want useful tools without a paywall; every entry is verified before listing, one line per entry.
 
 ## Why This List - Free Developer Tools With No Credit Card
 The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wider topic, and none of the rate-limit checking that made the first list heavy.
 
 ## Contents
-- [API and Testing](#api-and-testing) (19)
-- [Everyday Utilities](#everyday-utilities) (44)
+- [API and Testing](#api-and-testing) (20)
+- [Everyday Utilities](#everyday-utilities) (46)
 - [Code Playgrounds](#code-playgrounds) (6)
 - [Databases and Infra](#databases-and-infra) (5)
 - [Related Lists](#related-lists)
@@ -28,10 +28,10 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [JSONPlaceholder](https://jsonplaceholder.typicode.com/) | Free fake REST API for testing |
 | [Swagger Editor](https://editor.swagger.io/) | Design and validate OpenAPI specs |
 | [TestSprite](https://www.testsprite.com/pricing) | AI testing agent that checks web apps end to end, free plan with 150 credits a month and no card required |
-| [Periscope](https://www.getperiscope.ai/pricing) | Turns a task in any software into a REST or MCP endpoint that an agent runs on its own cloud desktop - free plan with 10 runs a week, no card needed | 
-| [curlr](https://curlr-wine.vercel.app/) | Fast keyboard-first API client for macOS, Windows and Linux |   
+| [Periscope](https://www.getperiscope.ai/pricing) | Turns a task in any software into a REST or MCP endpoint that an agent runs on its own cloud desktop - free plan with 10 runs a week, no card needed |
+| [curlr](https://curlr-wine.vercel.app/) | Fast keyboard-first API client for macOS, Windows and Linux |
 | [Phanera](https://www.phanera.com) | AI personas usability test your live website in real browsers and return prioritised fixes - free plan / MIT open source |
-| [SIGSHIP](https://sigship.dev/) | Go/no-go launch check for AI-built apps, 17 checks, no account needed |    
+| [SIGSHIP](https://sigship.dev/) | Go/no-go launch check for AI-built apps, 17 checks, no account needed |
 | [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) | Inspect JSON, SDK, curl and SSE error output to distinguish authentication, quota, rate-limit and stream failures; free, no account or API requests |
 | [arewepostquantum.com](https://arewepostquantum.com/) | Check whether a domain negotiates post-quantum TLS, with a free MCP server and JSON API |
 | [PandaProbe](https://pandaprobe.com) | open-source platform that traces, evaluates and monitors AI agents so they make fewer mistakes. |
@@ -40,6 +40,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [WebSocket Tester](https://tools.scoreroute.com/tools/websocket-tester/) | Test and debug WebSocket connections in the browser with live frames, auto-reconnect and heartbeats, no signup |
 | [dl.new](https://dl.new) | Coding-agent router with a flat weekly token budget, free tier with 10M DeepSeek tokens a week and no card needed |
 | [Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com) | Zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`), 37 stateless clinical and nutrition calculator APIs, and 5 SKILL.md agent skills; free, no signup, CC-BY-4.0 |
+| [polystatus.dev](https://polystatus.dev/) | Free status page for any domain in seconds, no account needed, checks every 15 minutes |
 
 ## Everyday Utilities
 | Tool | What it does |
@@ -74,7 +75,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [AutoCat](https://autocatsol.com/dev/) | 176 free browser tools - developer utilities such as timestamp, cron and PDF merge, plus Solana token checks that read public on-chain data, with no sign-up, no install and no card |
 | [elefcode](https://elefcode.com) | 157 free developer utilities that run entirely in your browser - JSON, JWT, regex, hashing and more, no account and nothing uploaded |
 | [ty](https://github.com/astral-sh/ty) | Extremely fast MIT Python type checker and language server from Astral, 1.0 released 1 Dec 2026 |
-| [Rex](https://www.superlogical.com/rex/download) | Free terminal and multiplexer from the Ghostty team that keeps sessions alive across machines for people and coding agents, no account and no telemetry | |
+| [Rex](https://www.superlogical.com/rex/download) | Free terminal and multiplexer from the Ghostty team that keeps sessions alive across machines for people and coding agents, no account and no telemetry |
 | [Skillland](https://skillland.io) | Free directory and validator that scores agent skills for Claude Code, Codex and Cursor, no sign-up |
 | [4Dev](https://4dev.net) | Free converters and 100+ dev tools in the browser, no sign-up |
 | [Cody's Dev Tools](https://devtools.codystools.online/) | Free offline desktop app with 29 dev tools - formatters, converters, encoders and generators, no account |
@@ -85,9 +86,11 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [Toolstack](https://tools.wordtk.com) | 111 free bilingual browser tools for JSON, encoding, text, images and PDF, no sign-up, nothing uploaded |
 | [IAP Screenshot Check](https://iapscreenshot.com/) | Client-side App Store IAP review screenshot dimension validator — zero upload, no signup, free |
 | [Tools360Pro PDF to Excel Converter](https://tools360pro.com/tools/pdf-to-excel.html) | Convert PDF tables to a real .xlsx file in the browser, with a preview editor to fix cells, free, no sign-up |
-| [DevToolBox](https://zapbits.xyz/tools/) | 374 free browser developer tools for JSON, encoding, crypto, SQL, regex and more, no sign-up, data stays in the browser | |
+| [DevToolBox](https://zapbits.xyz/tools/) | 374 free browser developer tools for JSON, encoding, crypto, SQL, regex and more, no sign-up, data stays in the browser |
 | [DevLune](https://devlune.is-a.si) | 32 free browser developer tools for JSON, encoding, regex, JWT and hashes, no account, nothing uploaded, open source (MIT) |
 | [SpokesX Video Transcript & SRT/VTT Converter](https://www.spokesx.com/tools/video-transcript-srt-vtt-converter) | Convert SRT and WebVTT subtitles bidirectionally, shift cue timestamps in milliseconds, extract indexable HTML5 `<details>` transcripts and plan WCAG 2.2 audio description gaps in the browser - no sign-up, nothing uploaded |
+| [ToolGuest](https://toolguest.com/) | 26 free client-side tools for developers and creators, YouTube transcript extractor, JSON formatter and more, no sign-up, nothing uploaded |
+| [HTMLProto](https://htmlproto.com/) | Share an HTML file or folder as a link in seconds, free forever with no sign-up |
 
 ## Code Playgrounds
 
@@ -98,7 +101,7 @@ The natural sequel to awesome-free-llm-apis - same promise ("free, no card"), wi
 | [JSFiddle](https://jsfiddle.net/) | Test and share code snippets quickly |
 | [StackBlitz](https://stackblitz.com/) | Full IDE running in browser |
 | [Can I Use](https://caniuse.com/) | Browser support tables for web features |
-| [HTML Code Viewer](https://htmlcodeviewer.org) | Free HTML sandbox with live preview, console and error list, paste code or open a file, no account and no ads | |
+| [HTML Code Viewer](https://htmlcodeviewer.org) | Free HTML sandbox with live preview, console and error list, paste code or open a file, no account and no ads |
 | [TechWebCode](https://www.techwebcode.in) | 17 free browser developer utilities plus a code playground running Python, Go, SQLite and JS/TS in the browser, no sign-up, all client-side |
 
 ## Databases and Infra
